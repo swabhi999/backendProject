@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Edit Task</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+
+ <div class="main w-full min-h-screen bg-zinc-900 text-white  p-10">
+     <h2 class="bg-zinc-800 text-3xl mb-5 w-1/4 text-center py-2 px-2 rounded-md "> <%= filename %></h2>
+     <input type="text" class="text-black" name="filename"vlaue="<%= filename %>" placeholder="enter new title">
+
+  <form action="/edit/<%= filename %>" method="POST">
+    <textarea class="text-black" name="details" rows="10" cols="40">
+<%= filedata %>
+    </textarea>
+    <button class="bg-orange-500 py-2 px-4 rounded-md mt-10" type="submit">Update Task</button>
+  </form>
+
+  <a class="underline  bg-blue-600 py-2 px-2 rounded-md" href="/">Cancel</a>
+</div>
+
+</body>
+</html>
